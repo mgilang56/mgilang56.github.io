@@ -1,0 +1,726 @@
+{
+  "ASSET_HERO_PORTRAIT": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/graduation-gilang.jpg",
+    "aspectRatio": "2:3",
+    "idealSize": "1200 × 1800 px",
+    "formats": [
+      "JPG",
+      "WEBP"
+    ],
+    "fallback": "Portrait frame with initials GM.",
+    "note": "Graduation portrait at the Institut Teknologi Sumatera gate; used as the primary hero image."
+  },
+  "ASSET_WISUDA_PHOTO": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/graduation-gilang.jpg",
+    "aspectRatio": "2:3",
+    "idealSize": "1200 × 1800 px",
+    "formats": [
+      "JPG",
+      "WEBP"
+    ],
+    "fallback": "Warm ivory graduation placeholder.",
+    "note": "Graduation portrait supplied by Gilang."
+  },
+  "ASSET_INTERNSHIP_CERTIFICATE": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/internship-certificate.png",
+    "aspectRatio": "1.414:1",
+    "idealSize": "2000 × 1414 px",
+    "formats": [
+      "PNG",
+      "JPG",
+      "PDF"
+    ],
+    "fallback": "Credential card with issuer, role, and period.",
+    "note": "SysLab internship certificate, 10 June–9 August 2024."
+  },
+  "ASSET_PUBLICATION_ACCEPTANCE": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/publication-acceptance-letter-public.jpg",
+    "aspectRatio": "3:4",
+    "idealSize": "1200 × 1600 px",
+    "formats": [
+      "PNG",
+      "JPG",
+      "PDF"
+    ],
+    "fallback": "Publication metadata card.",
+    "note": "Public-safe acceptance letter for SemNas SainTek Seri III."
+  },
+  "ASSET_PUBLICATION_PROCEEDINGS": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/publication-proceedings-page.jpg",
+    "aspectRatio": "9:16",
+    "idealSize": "1080 × 1920 px",
+    "formats": [
+      "JPG",
+      "PNG",
+      "PDF"
+    ],
+    "fallback": "Publication title and author list.",
+    "note": "Proceedings page screenshot supplied."
+  },
+  "ASSET_WATER_SAMPLING_FIELD": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/water-sampling-field.jpg",
+    "aspectRatio": "4:3",
+    "idealSize": "1600 × 1200 px",
+    "formats": [
+      "JPG",
+      "WEBP"
+    ],
+    "fallback": "Fieldwork illustration with sample bottle icon."
+  },
+  "ASSET_WATER_SAMPLING_FORM": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/water-sampling-form.jpg",
+    "aspectRatio": "4:3",
+    "idealSize": "1600 × 1200 px",
+    "formats": [
+      "JPG",
+      "PNG",
+      "PDF"
+    ],
+    "fallback": "Structured data-sheet mockup."
+  },
+  "ASSET_SYSLAB_BRIEFING": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/syslab-briefing.png",
+    "aspectRatio": "4:3",
+    "idealSize": "1600 × 1200 px",
+    "formats": [
+      "PNG",
+      "JPG",
+      "WEBP"
+    ],
+    "fallback": "Internship documentation card."
+  },
+  "ASSET_PRACTICUM_GROUP": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/practicum-group.jpg",
+    "aspectRatio": "4:3",
+    "idealSize": "1600 × 1200 px",
+    "formats": [
+      "JPG",
+      "WEBP"
+    ],
+    "fallback": "Group activity frame with neutral gradient."
+  },
+  "ASSET_TEAM_MEETING": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/team-meeting.jpg",
+    "aspectRatio": "4:3",
+    "idealSize": "1600 × 1200 px",
+    "formats": [
+      "JPG",
+      "WEBP"
+    ],
+    "fallback": "Collaboration scene placeholder."
+  },
+  "ASSET_CERTIFICATE_ANALYTICS_STATISTICS": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/asprak-analisis-data-statistika-2023-2024.png",
+    "aspectRatio": "1.414:1",
+    "idealSize": "2000 × 1414 px",
+    "formats": [
+      "PNG",
+      "JPG",
+      "PDF"
+    ],
+    "fallback": "Assistant practicum credential card.",
+    "note": "Analisis Data Statistika, Semester Ganjil 2023/2024."
+  },
+  "ASSET_CERTIFICATE_DATA_STRUCTURES": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/asprak-struktur-data-2023-2024.png",
+    "aspectRatio": "1.414:1",
+    "idealSize": "2000 × 1414 px",
+    "formats": [
+      "PNG",
+      "JPG",
+      "PDF"
+    ],
+    "fallback": "Data Structures assistant credential card."
+  },
+  "ASSET_CERTIFICATE_PROGRAMMING": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/asprak-algoritma-pemrograman-2024-2025.png",
+    "aspectRatio": "1.414:1",
+    "idealSize": "2000 × 1414 px",
+    "formats": [
+      "PNG",
+      "JPG",
+      "PDF"
+    ],
+    "fallback": "Programming assistant credential card."
+  },
+  "ASSET_CERTIFICATE_DATA_MINING": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/asprak-data-mining-2024-2025.png",
+    "aspectRatio": "1.414:1",
+    "idealSize": "2000 × 1414 px",
+    "formats": [
+      "PNG",
+      "JPG",
+      "PDF"
+    ],
+    "fallback": "Data Mining assistant credential card."
+  },
+  "ASSET_CERTIFICATE_SPATIAL_DATA": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/asprak-analisis-data-spasial-2024-2025.png",
+    "aspectRatio": "1.414:1",
+    "idealSize": "2000 × 1414 px",
+    "formats": [
+      "PNG",
+      "JPG",
+      "PDF"
+    ],
+    "fallback": "Spatial Data Analysis credential card."
+  },
+  "ASSET_CERTIFICATE_DEEP_LEARNING": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/asprak-deep-learning-2025-2026.png",
+    "aspectRatio": "1.414:1",
+    "idealSize": "2000 × 1414 px",
+    "formats": [
+      "PNG",
+      "JPG",
+      "PDF"
+    ],
+    "fallback": "Deep Learning assistant credential card."
+  },
+  "ASSET_CERTIFICATE_STATISTICS": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/asprak-komputasi-statistik-2024-2025-v2.png",
+    "aspectRatio": "1.414:1",
+    "idealSize": "2000 × 1414 px",
+    "formats": [
+      "PNG"
+    ],
+    "fallback": "Computational Statistics practicum assistant certificate.",
+    "note": "Official Faculty of Science certificate for SD3103 Komputasi Statistik, Odd Semester 2024/2025."
+  },
+  "ASSET_DEGREE_CERTIFICATE_PUBLIC": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/degree-certificate-public.jpg",
+    "aspectRatio": "1.414:1",
+    "idealSize": "2000 × 1414 px",
+    "formats": [
+      "JPG",
+      "PNG",
+      "PDF"
+    ],
+    "fallback": "Education card: Sarjana Sains Data, ITERA, 2026.",
+    "note": "Public-safe diploma preview; personal administrative details are masked."
+  },
+  "ASSET_BERTOPIC_TOPIC_MAP": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/bertopic-pipeline.png",
+    "aspectRatio": "645:369",
+    "idealSize": "1920 × 1100 px",
+    "formats": [
+      "PNG"
+    ],
+    "fallback": "BERTopic methodology pipeline.",
+    "note": "User-supplied pipeline diagram: SBERT → UMAP → HDBSCAN → CountVectorizer → c-TF-IDF."
+  },
+  "ASSET_BERTOPIC_PIPELINE": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/bertopic-pipeline.png",
+    "aspectRatio": "645:369",
+    "idealSize": "1920 × 1100 px",
+    "formats": [
+      "PNG"
+    ],
+    "fallback": "BERTopic methodology pipeline."
+  },
+  "ASSET_ITERA_CAMPUS": {
+    "status": "PENDING_ASSET",
+    "path": null,
+    "aspectRatio": "16:9",
+    "idealSize": "1920 × 1080 px",
+    "formats": [
+      "JPG",
+      "WEBP"
+    ],
+    "fallback": "Campus location card with ITERA label.",
+    "note": "Attach a separate campus photograph if available."
+  },
+  "ASSET_CREATIVE_PHOTO_01": {
+    "status": "PENDING_ASSET",
+    "path": null,
+    "aspectRatio": "4:5",
+    "idealSize": "1600 × 2000 px",
+    "formats": [
+      "JPG",
+      "WEBP"
+    ],
+    "fallback": "Editorial photo tile."
+  },
+  "ASSET_PROJECT_EXTRA_01": {
+    "status": "PENDING_ASSET",
+    "path": null,
+    "aspectRatio": "16:9",
+    "idealSize": "1920 × 1080 px",
+    "formats": [
+      "PNG",
+      "JPG",
+      "SVG",
+      "PDF"
+    ],
+    "fallback": "Project card with 'Case study in preparation'."
+  },
+  "ASSET_PROJECT_EXTRA_02": {
+    "status": "PENDING_ASSET",
+    "path": null,
+    "aspectRatio": "16:9",
+    "idealSize": "1920 × 1080 px",
+    "formats": [
+      "PNG",
+      "JPG",
+      "SVG",
+      "PDF"
+    ],
+    "fallback": "Project card with 'Case study in preparation'."
+  },
+  "ASSET_RESUME_PDF": {
+    "status": "PENDING_ASSET",
+    "path": null,
+    "aspectRatio": "N/A",
+    "idealSize": "PDF, 1–2 pages",
+    "formats": [
+      "PDF"
+    ],
+    "fallback": "Hero CTA scrolls to the profile summary."
+  },
+  "ASSET_TOOL_WEB_STACK": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/tools/tool-web-stack.png",
+    "aspectRatio": "3:2",
+    "idealSize": "640 × 440 px",
+    "formats": [
+      "PNG",
+      "WEBP"
+    ],
+    "fallback": "HTML, CSS, and JavaScript logo."
+  },
+  "ASSET_TOOL_HTML5": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/tools/tool-html5.png",
+    "aspectRatio": "3:2",
+    "idealSize": "640 × 440 px",
+    "formats": [
+      "PNG",
+      "WEBP"
+    ],
+    "fallback": "HTML5 logo."
+  },
+  "ASSET_TOOL_PYTHON": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/tools/tool-python.png",
+    "aspectRatio": "3:2",
+    "idealSize": "640 × 440 px",
+    "formats": [
+      "PNG",
+      "WEBP"
+    ],
+    "fallback": "Python logo."
+  },
+  "ASSET_TOOL_SQL": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/tools/tool-sql.png",
+    "aspectRatio": "3:2",
+    "idealSize": "640 × 440 px",
+    "formats": [
+      "PNG",
+      "WEBP"
+    ],
+    "fallback": "SQL and NewSQL logo."
+  },
+  "ASSET_TOOL_EXCEL": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/tools/tool-excel.png",
+    "aspectRatio": "3:2",
+    "idealSize": "640 × 440 px",
+    "formats": [
+      "PNG",
+      "WEBP"
+    ],
+    "fallback": "Microsoft Excel logo."
+  },
+  "ASSET_TOOL_POWER_BI": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/tools/tool-power-bi.png",
+    "aspectRatio": "3:2",
+    "idealSize": "640 × 440 px",
+    "formats": [
+      "PNG",
+      "WEBP"
+    ],
+    "fallback": "Power BI logo."
+  },
+  "ASSET_TOOL_TABLEAU": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/tools/tool-tableau.png",
+    "aspectRatio": "3:2",
+    "idealSize": "640 × 440 px",
+    "formats": [
+      "PNG",
+      "WEBP"
+    ],
+    "fallback": "Tableau logo."
+  },
+  "ASSET_TOOL_VSCODE": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/tools/tool-vscode.png",
+    "aspectRatio": "3:2",
+    "idealSize": "640 × 440 px",
+    "formats": [
+      "PNG",
+      "WEBP"
+    ],
+    "fallback": "Visual Studio Code logo."
+  },
+  "ASSET_TOOL_WORD": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/tools/tool-word.png",
+    "aspectRatio": "3:2",
+    "idealSize": "640 × 440 px",
+    "formats": [
+      "PNG",
+      "WEBP"
+    ],
+    "fallback": "Microsoft Word logo."
+  },
+  "ASSET_SOCIAL_INSTAGRAM": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/social/social-instagram.png",
+    "aspectRatio": "1:1",
+    "idealSize": "240 × 240 px",
+    "formats": [
+      "PNG",
+      "WEBP"
+    ],
+    "fallback": "Instagram logo."
+  },
+  "ASSET_SOCIAL_LINKEDIN": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/social/social-linkedin.png",
+    "aspectRatio": "1:1",
+    "idealSize": "240 × 240 px",
+    "formats": [
+      "PNG",
+      "WEBP"
+    ],
+    "fallback": "LinkedIn logo."
+  },
+  "ASSET_SOCIAL_WHATSAPP": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/social/social-whatsapp.png",
+    "aspectRatio": "1:1",
+    "idealSize": "240 × 240 px",
+    "formats": [
+      "PNG",
+      "WEBP"
+    ],
+    "fallback": "WhatsApp logo."
+  },
+  "ASSET_ORG_ITERA": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/organizations/org-itera.png",
+    "aspectRatio": "5:3",
+    "idealSize": "1000 × 720 px",
+    "formats": [
+      "PNG"
+    ],
+    "fallback": "Institut Teknologi Sumatera logo."
+  },
+  "ASSET_ORG_SYSLAB": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/organizations/org-syslab.png",
+    "aspectRatio": "5:3",
+    "idealSize": "1000 × 720 px",
+    "formats": [
+      "PNG"
+    ],
+    "fallback": "SysLab logo."
+  },
+  "ASSET_ORG_HMSD": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/organizations/org-hmsd.png",
+    "aspectRatio": "5:3",
+    "idealSize": "1000 × 720 px",
+    "formats": [
+      "PNG"
+    ],
+    "fallback": "Himpunan Mahasiswa Sains Data logo."
+  },
+  "ASSET_ORG_SAINS_DATA_2021": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/organizations/org-sains-data-2021.jpg",
+    "aspectRatio": "5:3",
+    "idealSize": "1000 × 720 px",
+    "formats": [
+      "JPG"
+    ],
+    "fallback": "Sains Data 2021 logo."
+  },
+  "ASSET_INCITE_SCORE_PUBLIC": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/incite-score-report-public.png",
+    "aspectRatio": "1.414:1",
+    "idealSize": "2000 × 1414 px",
+    "formats": [
+      "PNG"
+    ],
+    "fallback": "Credential card showing the official InciTe total score.",
+    "note": "Public-safe ITERA English Proficiency Test (InciTe) score report."
+  },
+  "ASSET_PRACTICUM_ADS": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/practicum-analisis-data-statistika.png",
+    "aspectRatio": "4:3",
+    "idealSize": "1600 × 1200 px",
+    "formats": [
+      "PNG"
+    ],
+    "fallback": "Statistical Data Analysis laboratory session."
+  },
+  "ASSET_PRACTICUM_SPATIAL": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/practicum-analisis-data-spasial.jpeg",
+    "aspectRatio": "4:3",
+    "idealSize": "1600 × 1200 px",
+    "formats": [
+      "JPG"
+    ],
+    "fallback": "Spatial Data Analysis laboratory session."
+  },
+  "ASSET_PRACTICUM_ALPRO": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/practicum-algoritma-pemrograman.png",
+    "aspectRatio": "4:3",
+    "idealSize": "1600 × 1200 px",
+    "formats": [
+      "PNG"
+    ],
+    "fallback": "Algorithmic Programming laboratory session."
+  },
+  "ASSET_PRACTICUM_SESSION": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/practicum-mentoring-session.png",
+    "aspectRatio": "4:3",
+    "idealSize": "1600 × 1200 px",
+    "formats": [
+      "PNG"
+    ],
+    "fallback": "Practicum mentoring session."
+  },
+  "ASSET_PRACTICUM_COMSTAT": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/practicum-komputasi-statistik.jpeg",
+    "aspectRatio": "4:3",
+    "idealSize": "1600 × 1200 px",
+    "formats": [
+      "JPG"
+    ],
+    "fallback": "Computational Statistics practicum group."
+  },
+  "ASSET_CERTIFICATE_HMSD_INTERNAL": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/sertifikat-staf-internal-hmsd-2023-2024.png",
+    "aspectRatio": "1.414:1",
+    "idealSize": "2000 × 1414 px",
+    "formats": [
+      "PNG",
+      "JPG"
+    ],
+    "fallback": "HMSD Internal Division staff certificate, 2023/2024."
+  },
+  "ASSET_TOOL_R": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/tools/tool-r-language.png",
+    "note": "R language logo uploaded by the user."
+  },
+  "ASSET_TOOL_GMAIL": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/tools/tool-gmail.png",
+    "note": "Gmail logo uploaded by the user."
+  },
+  "ASSET_TOOL_COLAB": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/tools/tool-google-colab.png",
+    "note": "Google Colab logo uploaded by the user."
+  },
+  "ASSET_TOOL_GEE": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/tools/tool-google-earth-engine.png",
+    "note": "Google Earth Engine logo uploaded by the user."
+  },
+  "ASSET_TOOL_QGIS": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/tools/tool-qgis.png",
+    "note": "QGIS logo uploaded by the user."
+  },
+  "ASSET_TOOL_RSTUDIO": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/tools/tool-rstudio.png",
+    "note": "RStudio logo uploaded by the user."
+  },
+  "ASSET_HMSD_ACARA": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/organizations/hmsd-acara1.jpg",
+    "aspectRatio": "4:3",
+    "idealSize": "1280 × 960 px",
+    "formats": [
+      "JPG"
+    ],
+    "fallback": "Dokumentasi kegiatan HMSD."
+  },
+  "ASSET_HMSD_DSC": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/organizations/hmsd-internal-dsc.jpg",
+    "aspectRatio": "2:1",
+    "idealSize": "1600 × 777 px",
+    "formats": [
+      "JPG"
+    ],
+    "fallback": "Dokumentasi kegiatan internal HMSD."
+  },
+  "ASSET_HMSD_OLYMPIC": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/organizations/hmsd-itera-olympic.jpg",
+    "aspectRatio": "3:4",
+    "idealSize": "960 × 1280 px",
+    "formats": [
+      "JPG"
+    ],
+    "fallback": "Dokumentasi kegiatan HMSD ITERA Olympic."
+  },
+  "ASSET_HMSD_KADERISASI": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/organizations/hmsd-kaderisasi.jpg",
+    "aspectRatio": "9:16",
+    "idealSize": "720 × 1280 px",
+    "formats": [
+      "JPG"
+    ],
+    "fallback": "Dokumentasi kegiatan kaderisasi HMSD."
+  },
+  "ASSET_HMSD_PEMILIHAN_KETUA": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/organizations/hmsd-pemilihan-ketua.jpg",
+    "aspectRatio": "16:9",
+    "idealSize": "1040 × 585 px",
+    "formats": [
+      "JPG"
+    ],
+    "fallback": "Dokumentasi kegiatan HMSD."
+  },
+  "ASSET_HMSD_RIUH": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/organizations/hmsd-riuh.jpg",
+    "aspectRatio": "4:3",
+    "idealSize": "1280 × 960 px",
+    "formats": [
+      "JPG"
+    ],
+    "fallback": "Dokumentasi kegiatan HMSD."
+  },
+  "ASSET_TOOL_POWERPOINT": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/tools/tool-powerpoint.png",
+    "aspectRatio": "1:1",
+    "idealSize": "640 × 640 px",
+    "formats": [
+      "PNG"
+    ],
+    "fallback": "Microsoft PowerPoint logo supplied by the user."
+  },
+  "ASSET_TOOL_LATEX": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/tools/tool-latex.png",
+    "aspectRatio": "1.19:1",
+    "idealSize": "640 × 540 px",
+    "formats": [
+      "PNG"
+    ],
+    "fallback": "LaTeX logo supplied by the user."
+  },
+  "ASSET_TOOL_LOOKER_STUDIO": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/tools/tool-looker-studio.png",
+    "aspectRatio": "1.86:1",
+    "idealSize": "640 × 344 px",
+    "formats": [
+      "PNG"
+    ],
+    "fallback": "Looker Studio logo supplied by the user."
+  },
+  "ASSET_TOOL_NOTION": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/tools/tool-notion.png",
+    "aspectRatio": "4:3",
+    "idealSize": "640 × 480 px",
+    "formats": [
+      "PNG"
+    ],
+    "fallback": "Notion logo supplied by the user."
+  },
+  "ASSET_MOSQUID_PROJECT_COVER": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/mosquid-project-cover.jpg",
+    "aspectRatio": "16:9",
+    "idealSize": "1600 × 900 px",
+    "formats": [
+      "JPG"
+    ],
+    "fallback": "Mosquid Streamlit application preview.",
+    "note": "Portfolio cover composed from the Streamlit app screenshot supplied by the user."
+  },
+  "ASSET_MOSQUID_STREAMLIT_SCREENSHOT": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/mosquid-streamlit-app.jpg",
+    "aspectRatio": "9:16",
+    "idealSize": "1080 × 1920 px",
+    "formats": [
+      "JPG"
+    ],
+    "fallback": "Mosquid Streamlit application screenshot.",
+    "note": "Screenshot of the live Mosquid Streamlit application supplied by the user; browser chrome cropped."
+  },
+  "ASSET_NAV_PROFILE_PHOTO": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/images/profile-formal-tie.jpg",
+    "aspectRatio": "5:7",
+    "idealSize": "640 × 912 px",
+    "formats": [
+      "JPG"
+    ],
+    "fallback": "Formal profile photo in a suit and tie.",
+    "note": "Profile portrait cropped from the public degree certificate preview."
+  },
+  "ASSET_BERTOPIC_THESIS_PDF": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/documents/bertopic_Final.pdf",
+    "aspectRatio": "N/A",
+    "idealSize": "PDF · 173 pages",
+    "formats": [
+      "PDF"
+    ],
+    "fallback": "Full BERTopic undergraduate thesis."
+  },
+  "ASSET_MOSQUID_ARTICLE_PDF": {
+    "status": "READY_TO_ATTACH",
+    "path": "assets/documents/KlasifikasiSuaraNyamuk.pdf",
+    "aspectRatio": "N/A",
+    "idealSize": "PDF · 8 pages",
+    "formats": [
+      "PDF"
+    ],
+    "fallback": "CNN mosquito sound classification research paper."
+  }
+}

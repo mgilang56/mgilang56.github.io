@@ -1,0 +1,22 @@
+PORTOFOLIO MUHAMMAD GILANG MARTIANSYAH MUHARRAM
+
+1. Ekstrak file ZIP.
+2. Buka folder proyek di VS Code.
+3. Jalankan: python -m http.server 8000
+4. Buka: http://localhost:8000
+
+Gunakan tombol ID / EN untuk mengganti bahasa dan tombol tema untuk mengganti tampilan.
+Foto profil formal di pojok kiri atas dengan label PORTFOLIO, badge gelar S.Si.D. terhubung ke PDDikti, tombol status kelulusan dan navigasi cepat sisi kiri dihapus, sertifikat Asisten Praktikum Komputasi Statistik Semester Gasal 2024/2025 diperbarui, serta empat kartu Institusi & Komunitas terhubung ke Instagram resminya.
+
+Ringkasan BERTopic, 13 nama topik, metrik, diagram pipeline, dan skripsi PDF diambil dari bertopic_Final.pdf.
+Ringkasan klasifikasi suara nyamuk, spesifikasi CNN, evaluasi, dan artikel PDF diambil dari KlasifikasiSuaraNyamuk.pdf.
+
+Dokumen PDF tersedia di assets/documents/.
+Tautan folder Google Drive untuk BERTopic dan klasifikasi suara nyamuk sudah ditambahkan ke detail proyek.
+Aplikasi Mosquid: https://mosquid1.streamlit.app
+
+Isi profil, kontak, pengalaman, proyek, kredensial, dan aset ada di js/data.js.
+Terjemahan Bahasa Indonesia/English ada di js/i18n.js.
+Interaksi website ada di js/app.js.
+Desain dan tampilan responsif ada di styles.css.
+Baca README.md untuk panduan lengkap.
