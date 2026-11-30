@@ -140,11 +140,6 @@ http://localhost:8000
 
 ---
 
-## 🌍 Live Portfolio
-
-🚀 **Explore my personal portfolio:**
-
-[![Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mgilang56.github.io)
 
 ---
 
@@ -156,9 +151,6 @@ I'm open to opportunities in data analytics, machine learning, research collabor
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mgilang-mm/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mgilangmartiansyahm/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/6285157725574)
-
-📄 **Curriculum Vitae:** [View CV on Google Drive](https://drive.google.com/drive/folders/1JvG92G1gFrJHlizM8OxCpV8oD4dopiXm?usp=sharing)
-
 ---
 
 <p align="center">
